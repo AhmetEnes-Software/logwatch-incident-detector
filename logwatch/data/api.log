@@ -1,0 +1,50 @@
+2026-01-20T12:00:05Z api INFO GET /products 200 latency_ms=32
+2026-01-20T12:00:12Z api INFO GET /products 200 latency_ms=29
+2026-01-20T12:00:33Z api INFO GET /checkout 200 latency_ms=41
+
+2026-01-20T12:01:10Z api INFO GET /products 200 latency_ms=34
+2026-01-20T12:01:18Z api ERROR GET /checkout 500 error=DBTimeout
+2026-01-20T12:01:40Z api INFO GET /products 200 latency_ms=30
+
+2026-01-20T12:02:05Z api INFO GET /products 200 latency_ms=33
+2026-01-20T12:02:11Z api INFO GET /checkout 200 latency_ms=45
+
+2026-01-20T12:03:09Z api INFO GET /products 200 latency_ms=31
+2026-01-20T12:03:21Z api INFO GET /products 200 latency_ms=30
+
+2026-01-20T12:04:02Z api INFO GET /products 200 latency_ms=35
+2026-01-20T12:04:17Z api ERROR GET /checkout 500 error=DBTimeout
+
+2026-01-20T12:05:08Z api INFO GET /products 200 latency_ms=28
+2026-01-20T12:05:27Z api INFO GET /checkout 200 latency_ms=44
+
+2026-01-20T12:06:03Z api INFO GET /products 200 latency_ms=30
+2026-01-20T12:06:19Z api INFO GET /products 200 latency_ms=31
+
+2026-01-20T12:07:07Z api INFO GET /products 200 latency_ms=33
+2026-01-20T12:07:20Z api ERROR GET /checkout 500 error=DBTimeout
+
+2026-01-20T12:08:01Z api ERROR GET /checkout 500 error=DBTimeout
+2026-01-20T12:08:05Z api ERROR GET /checkout 500 error=DBTimeout
+2026-01-20T12:08:10Z api ERROR GET /checkout 500 error=DBTimeout
+2026-01-20T12:08:13Z api ERROR GET /checkout 500 error=DBTimeout
+2026-01-20T12:08:17Z api ERROR GET /checkout 500 error=DBTimeout
+2026-01-20T12:08:22Z api ERROR GET /checkout 500 error=DBTimeout
+
+2026-01-20T12:09:06Z api INFO GET /products 200 latency_ms=32
+2026-01-20T12:09:15Z api INFO GET /checkout 200 latency_ms=46
+
+2026-01-20T12:10:03Z api INFO GET /products 200 latency_ms=29
+2026-01-20T12:10:21Z api INFO GET /products 200 latency_ms=30
+
+2026-01-20T12:11:02Z api INFO GET /products 200 latency_ms=31
+2026-01-20T12:11:18Z api ERROR GET /checkout 500 error=DBTimeout
+
+2026-01-20T12:12:07Z api INFO GET /products 200 latency_ms=33
+2026-01-20T12:12:19Z api INFO GET /checkout 200 latency_ms=43
+
+2026-01-20T12:13:04Z api INFO GET /products 200 latency_ms=30
+2026-01-20T12:13:22Z api INFO GET /products 200 latency_ms=30
+
+2026-01-20T12:14:09Z api INFO GET /products 200 latency_ms=32
+2026-01-20T12:14:20Z api INFO GET /checkout 200 latency_ms=45
